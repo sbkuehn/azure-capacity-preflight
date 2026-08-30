@@ -1,7 +1,4 @@
 # Azure Capacity Preflight
-## Author
-
-Shannon Eldridge-Kuehn ([Cloudy Musings](https://www.shankuehn.io))
 
 Companion repo to [Boxed In: Working With Azure's Region Constraints Instead of Getting Surprised By Them](https://www.shankuehn.io/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them) on Cloudy Musings.
 
@@ -52,16 +49,15 @@ Run `./scripts/preflight-check.sh --help` for the full flag list.
 
 ## Sample output
 
-```
 == Region: eastus ==
-Name                    Zones      Restrictions
-----------------------  ---------  --------------
-Standard_D2s_v5         1,2,3
-Standard_D4s_v5         1,2,3
-Standard_D8s_v5         1,2       NotAvailableForSubscription
-  [OK]   standardDDSv5Family in eastus: 42 vCPU headroom
-  [FAIL] standardNCASv3_T4Family in eastus: only 0 vCPU headroom (limit 0, used 0)
-```
+Name Zones Restrictions
+
+Standard_D2s_v5 1,2,3
+Standard_D4s_v5 1,2,3
+Standard_D8s_v5 1,2 NotAvailableForSubscription
+[OK] standardDDSv5Family in eastus: 42 vCPU headroom
+[FAIL] standardNCASv3_T4Family in eastus: only 0 vCPU headroom (limit 0, used 0)
+
 
 A `FAIL` here doesn't necessarily mean something is broken. It's the script doing its job: telling you, before you deploy, that this family needs a quota request in this region before you build on top of it.
 
@@ -71,7 +67,7 @@ See [`examples/github-actions-preflight.yml`](examples/github-actions-preflight.
 
 ## Docs
 
-- [`docs/usage.md`](docs/usage.md): how the two checks work under the hood, how to read `restrictions.reasonCode`, and how to extend the script with more families
+- [`docs/usage.md`](docs/usage.md): how the two checks work under the hood, how to read `restrictions.reasonCode`, and how to grow the list with more families
 - [`docs/checklist.md`](docs/checklist.md): the pre-deployment checklist from the blog post, as a standalone reference
 
 ## Related reading
@@ -82,6 +78,10 @@ See [`examples/github-actions-preflight.yml`](examples/github-actions-preflight.
 - [Increase regional vCPU quotas](https://learn.microsoft.com/en-us/azure/quotas/regional-quota-requests)
 - [On-demand capacity reservation overview](https://learn.microsoft.com/en-us/azure/virtual-machines/capacity-reservation-overview)
 - [Azure Service Health documentation](https://learn.microsoft.com/en-us/azure/service-health/)
+
+## Author
+
+Shannon Eldridge-Kuehn ([Cloudy Musings](https://www.shankuehn.io))
 
 ## License
 
