@@ -1,4 +1,7 @@
 # Azure Capacity Preflight
+## Author
+
+Shannon Eldridge-Kuehn ([Cloudy Musings](https://www.shankuehn.io))
 
 Companion repo to [Boxed In: Working With Azure's Region Constraints Instead of Getting Surprised By Them](https://www.shankuehn.io/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them) on Cloudy Musings.
 
