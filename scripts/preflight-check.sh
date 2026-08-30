@@ -2,6 +2,9 @@
 #
 # preflight-check.sh
 #
+# Author: Shannon Eldridge-Kuehn
+# https://www.shankuehn.io
+#
 # Checks SKU availability AND vCPU quota headroom together for a set of
 # region / VM-family combinations, before you ever attempt a deployment.
 #
