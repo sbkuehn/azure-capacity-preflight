@@ -49,7 +49,7 @@ A `[FAIL]` here means your current quota limit, minus what's already in use, is 
 
 Remember that Azure tracks Total Regional vCPU quota and per-family vCPU quota as separate limits. This script only checks the family-level quota you give it. If you're deploying a lot of a given family, make sure the regional total has room too, or you'll pass this check and still get denied.
 
-## Extending it
+## Extending Regions and/or Family
 
 To add a new region or family, just add it to the `REGIONS` or `FAMILIES` list (via flag or environment variable, see the README). To find the exact family name Azure uses for quota purposes, run:
 
