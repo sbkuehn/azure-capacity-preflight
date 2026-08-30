@@ -30,7 +30,7 @@ The `restrictions` column, when populated, tells you why a SKU isn't available t
 - `NotAvailableForSubscription`: the SKU exists in the region, but your subscription type or offer doesn't have access to it. Often resolved with a support request.
 - `EphemeralOSDiskNotSupported` and similar: capability-specific restrictions unrelated to quota or capacity. Not a signal of scarcity, just a feature gap for that combination.
 
-If a SKU you need shows a restriction and you're not sure why, that's worth a support ticket before you build a design around it.
+If a SKU you need shows a restriction and you're not sure why, that's worth a support ticket before you build a design around that reality.
 
 ## Reading the quota check
 
