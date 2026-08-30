@@ -45,7 +45,7 @@ LIMIT=$(echo "$USAGE" | jq -r '.[0].limit // 0')
 HEADROOM=$((LIMIT - CURRENT))
 ```
 
-A `[FAIL]` here means your current quota limit, minus what's already in use, is below the headroom you asked the script to enforce. It does not mean Azure is out of capacity. It means you should either request a quota increase now, or lower your expectations for how much you can deploy in that region without one. See the blog post's section on requesting an increase, and the [Increase VM-family vCPU quotas](https://learn.microsoft.com/en-us/azure/quotas/per-vm-quota-requests) and [Increase regional vCPU quotas](https://learn.microsoft.com/en-us/azure/quotas/regional-quota-requests) docs for the actual request flow.
+A `[FAIL]` here means your current quota limit, minus what's already in use, is below the headroom you asked the script to enforce. It does not mean Azure is out of capacity. It means you should either request a quota increase now, or lower your expectations for how much you can deploy in that region without one. See the blog post's section on requesting an increase, plus the [Increase VM-family vCPU quotas](https://learn.microsoft.com/en-us/azure/quotas/per-vm-quota-requests) and [Increase regional vCPU quotas](https://learn.microsoft.com/en-us/azure/quotas/regional-quota-requests) docs for the actual request flow.
 
 Remember that Azure tracks Total Regional vCPU quota and per-family vCPU quota as separate limits. This script only checks the family-level quota you give it. If you're deploying a lot of a given family, make sure the regional total has room too, or you'll pass this check and still get denied.
 
