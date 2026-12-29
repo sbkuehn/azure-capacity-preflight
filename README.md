@@ -1,6 +1,6 @@
 # Azure Capacity Preflight
 
-Companion repo to [Boxed In: Working With Azure's Region Constraints Instead of Getting Surprised By Them](https://www.shankuehn.io/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them) on Cloudy Musings.
+Companion repo to [Boxed In: Working With Azure's Region Constraints Instead of Getting Surprised By Them](https://wrongroadsworthtaking.com/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them/) on Wrong Roads Worth Taking.
 
 A vCPU quota increase does not mean Azure has physical hardware waiting for you. Deployment success depends on two separate gates: your subscription's quota, and whatever physical capacity Azure actually has in that region and zone at that moment. Passing one doesn't guarantee the other, and most teams only find that out when an `AllocationFailed` error shows up mid-deployment.
 
@@ -72,7 +72,7 @@ See [`examples/github-actions-preflight.yml`](examples/github-actions-preflight.
 
 ## Related reading
 
-- [Boxed In: Working With Azure's Region Constraints](https://www.shankuehn.io/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them) (the post this repo accompanies)
+- [Boxed In: Working With Azure's Region Constraints](https://wrongroadsworthtaking.com/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them/) (the post this repo accompanies)
 - [Azure Quotas overview](https://learn.microsoft.com/en-us/azure/quotas/quotas-overview)
 - [Increase VM-family vCPU quotas](https://learn.microsoft.com/en-us/azure/quotas/per-vm-quota-requests)
 - [Increase regional vCPU quotas](https://learn.microsoft.com/en-us/azure/quotas/regional-quota-requests)
@@ -81,7 +81,7 @@ See [`examples/github-actions-preflight.yml`](examples/github-actions-preflight.
 
 ## Author
 
-Shannon Eldridge-Kuehn ([Cloudy Musings](https://www.shankuehn.io))
+Shannon Eldridge-Kuehn ([Wrong Roads Worth Taking](https://wrongroadsworthtaking.com))
 
 ## License
 
