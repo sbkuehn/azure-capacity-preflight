@@ -3,7 +3,7 @@
 # preflight-check.sh
 #
 # Author: Shannon Eldridge-Kuehn
-# https://www.shankuehn.io
+# https://wrongroadsworthtaking.com
 #
 # Checks SKU availability AND vCPU quota headroom together for a set of
 # region / VM-family combinations, before you ever attempt a deployment.
@@ -16,7 +16,7 @@
 # already broken.
 #
 # Companion script for:
-# https://www.shankuehn.io/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them
+# https://wrongroadsworthtaking.com/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them/
 #
 # Usage:
 #   ./preflight-check.sh

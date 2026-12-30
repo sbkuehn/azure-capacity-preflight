@@ -1,6 +1,6 @@
 # Pre-deployment capacity checklist
 
-The checklist from [Boxed In: Working With Azure's Region Constraints](https://www.shankuehn.io/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them), kept here as a standalone reference you can copy into a design review or a runbook.
+The checklist from [Boxed In: Working With Azure's Region Constraints](https://wrongroadsworthtaking.com/post/boxed-in-working-with-azure-s-region-constraints-instead-of-getting-surprised-by-them/), kept here as a standalone reference you can copy into a design review or a runbook.
 
 - [ ] Ran `scripts/preflight-check.sh` (or `az vm list-skus` manually) against every target region and SKU family, not just the primary one
 - [ ] Confirmed both Total Regional vCPU quota *and* the specific VM-family quota have headroom, not just one of the two
